@@ -1,0 +1,10 @@
+attack_category,Training,Known Test,Held-Out Test,Excluded Overlap
+Benign,16194,5227,0,24
+BruteForce,203,74,0,0
+DDoS,341441,113807,0,0
+DoS,96797,32507,0,0
+Mirai,0,0,51341,0
+Recon,0,0,13311,0
+Spoofing,0,0,9186,0
+WebBased,336,138,0,0
+TOTAL,454971,151753,73838,24
